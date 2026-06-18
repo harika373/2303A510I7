@@ -1,0 +1,366 @@
+################################################################################
+# PYTHON
+################################################################################
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+################################################################################
+# NODE & NPM
+################################################################################
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
+/build
+/dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# npm
+npm-shrinkwrap.json
+
+# yarn
+yarn-lock.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# pnpm
+pnpm-lock.yaml
+
+# bun
+bun.lockb
+
+################################################################################
+# IDEs & EDITORS
+################################################################################
+
+.vscode/
+.vscode-insiders/
+.idea/
+.idea_modules/
+.project
+.pydevproject
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# IntelliJ
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code specific
+.vscode-test
+.vscode-test-e2e
+
+# WebStorm
+.idea/
+*.iml
+
+# VSCode
+.history/
+.ionide/
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+################################################################################
+# OS SPECIFIC FILES
+################################################################################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+################################################################################
+# TEMPORARY & BACKUP FILES
+################################################################################
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*~
+*.swp
+*.swo
+*.orig
+
+# System files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+################################################################################
+# DATABASE FILES
+################################################################################
+
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+
+# PostgreSQL
+*.sql
+*.sql.bak
+
+################################################################################
+# BUILD & DISTRIBUTION
+################################################################################
+
+bin/
+obj/
+dist/
+build/
+.gradle/
+gradle/
+
+# Java
+*.class
+*.jar
+*.war
+*.rar
+
+# Maven
+target/
+.m2/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.orig
+release.properties
+release-pom.xml
+
+# Gradle
+.gradle
+build/
+
+# .NET
+bin/
+obj/
+*.suo
+*.sln.docstates
+
+################################################################################
+# ENVIRONMENT & CONFIGURATION
+################################################################################
+
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuration
+config.local.js
+config.local.json
+local.properties
+settings.local.properties
+
+# Secrets
+.secrets/
+secrets.yaml
+secrets.json
+
+################################################################################
+# LOGS & CACHE
+################################################################################
+
+logs/
+*.log
+log/
+.cache/
+cache/
+
+################################################################################
+# PROJECT SPECIFIC
+################################################################################
+
+# Screenshots (optional - uncomment if needed)
+# screenshots/
+
+# Dependencies lock files (optional)
+# Uncomment if using lock files in version control
+# package-lock.json
+# yarn.lock
+
+# Built/compiled files
+dist/
+build/
+out/
+
+# IDE workspace files
+.workspace
+.project-settings
+
+# OS generated files
+.classpath
+.factorypath
+.c9/
